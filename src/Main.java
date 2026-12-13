@@ -25,7 +25,7 @@ public class Main{
         return total;
     }
     public static void main(String[] args){
-        Student[] all={
+        Student[] all={ //create Students
                 new Student("Aigerim","S001","Computer Science"),
                 new Student("Daniyar","S002","Software Engineering"),
                 new Student("Madina","S003","Data Science"),
@@ -40,6 +40,7 @@ public class Main{
         for(int i=0;i<all.length;i++){
             System.out.println(all[i]);
         }
+        //create course and add students
         Course course=new Course("Programming","Dr. Smith",5);
         for(int i=0;i<all.length;i++){
             course.addStudent(all[i],i);
