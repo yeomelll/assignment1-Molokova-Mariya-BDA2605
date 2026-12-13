@@ -41,5 +41,5 @@ java Main
 ![Program output](docs/screenshots/output1.png)
 
 ## E. Reflection
-While doing this project, I learned how to create private classes, getters and setters. I also learned how to use arrays in Java and how to use two classes together (f.r Course class contains Student class). I learned how to use and connect Git and Github as well.
-For me, the hardest part was to understand how to connect Git to this application and sometimes I faced difficulties with the task, specifically how to use getters and setters. However, this assignment made me understand how important setters and getters actually are, f.r in my code they check the GPA, so the wrong data couldn’t be saved. OOP is useful for organizing code and making it easier to write.
+While doing this project, I learned how to create private classes, getters and setters. I also learned how to use arrays in Java and how to use two classes together (for example Course class contains Student class). I learned how to use and connect Git and Github as well.
+For me, the hardest part was to understand how to connect Git to this application and sometimes I faced difficulties with the task, specifically how to use getters and setters. However, this assignment made me understand how important setters and getters actually are, for example in my code they check the GPA, so the wrong data couldn’t be saved. OOP is useful for organizing code and making it easier to write.
