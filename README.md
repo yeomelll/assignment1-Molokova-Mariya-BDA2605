@@ -1,9 +1,7 @@
 # Assignment 1: Object-Oriented Student Management System
 
 ## A. Project Overview
-My project is a Java console program that works with students and a course.It has three classes:Student,Course and Main.The program creates students,changes their GPA and credits,adds them to a course,and calculates the average GPA,the student with the most credits,the top student by GPA,the number of honors students and the total credits.
-
-In my project I used the following topics:variables and data types,conditions (if),loops (for),arrays,constructors,getters and setters,and composition between classes.
+My project is a Java console program that works with students and a course.It has three classes:Student,Course and Main.The program creates students,changes their GPA and credits,adds them to a course,and calculates the average GPA,the student with the most credits,the top student by GPA,the number of honors students and the total credits. In my project I used the following topics:variables and data types,conditions (if),loops (for),arrays,constructors,getters and setters,and composition between classes.
 
 ## B. Class Descriptions
 
